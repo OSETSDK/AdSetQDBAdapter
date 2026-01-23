@@ -1,0 +1,6 @@
+framework module AdSetQDBAdapter {
+  umbrella header "AdSetQDBAdapter.h"
+  export *
+
+  module * { export * }
+}
