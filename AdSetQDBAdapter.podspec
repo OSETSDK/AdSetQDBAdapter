@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = "AdSetQDBAdapter"
-  s.version      = "2.0.1.0"
+  s.version      = "2.0.1.1"
   s.summary      = "AdSet广告对接适配器类"
   s.description  = <<-DESC
                     AdSetQDAAdapter 是一个专业的广告聚合SDK，提供高效的广告展示和收益优化功能。
@@ -32,7 +32,7 @@ Pod::Spec.new do |s|
   # ================= 第三方依赖库 =================
 
   s.dependency 'OSETCoreAd'
-  s.dependency 'AdSetQDBAdSDK'
+  s.dependency 'AdSetQDBAdSDK', '= 7.9.4.37'
 
   s.user_target_xcconfig = { 'OTHER_LDFLAGS' => '-ObjC' }
 
